@@ -6,6 +6,7 @@ import DeleteStudent from './components/DeleteStudent';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ViewAllStudents from './components/ViewAllStudents';
 import Login from './components/Login';
+import SignUp from './components/Signup';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <Route path="/delete" element={<DeleteStudent/>}/>
       <Route path="/ViewAll" element={<ViewAllStudents/>}/>
       <Route path="/" element={<Login/>}/>
+      <Route path="/signup" element={<SignUp/>}/>
     </Routes>
     </BrowserRouter>
   );
